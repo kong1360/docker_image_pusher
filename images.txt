@@ -18,6 +18,6 @@
 #flashcatcloud/categraf:v0.5.15
 #victoriametrics/victoria-metrics:v1.152.0
 #flashcatcloud/nightingale:9.1.1
-#redis:7.4.9
+redis:7.4.8
 #docker.elastic.co/beats/filebeat:7.17.29
-docker.elastic.co/logstash/logstash:7.17.29
+#docker.elastic.co/logstash/logstash:7.17.29
